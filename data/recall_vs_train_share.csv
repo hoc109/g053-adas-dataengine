@@ -1,0 +1,24 @@
+dim,key,n_boxes,recall_baseline,test_share_pct,recall_R1_E2_hard100,recall_R2_R2_mix70_4k,recall_R3_R3_mix70_4k,train_share_pct,delta_recall_pts,diagnosis
+class,bus,1583,57.74,1.38,62.16,56.79,58.12,1.4,0.38,Class/slice rất hiếm trong train -> Thiếu dữ liệu nặng (cần hard mining)
+class,car,82281,78.6,71.47,76.74,77.7,77.84,71.65,-0.76,Hiệu năng ổn định
+class,pedestrian,9192,65.67,7.98,65.71,64.59,65.05,7.97,-0.62,Điều kiện khó / bị che -> Thiếu mẫu khó đại diện (ưu tiên hard mining)
+class,traffic sign,18066,69.84,15.69,70.28,69.52,70.56,15.62,0.72,Điều kiện khó / bị che -> Thiếu mẫu khó đại diện (ưu tiên hard mining)
+class,truck,4001,60.56,3.48,60.03,59.19,60.48,3.35,-0.08,Class/slice rất hiếm trong train -> Thiếu dữ liệu nặng (cần hard mining)
+size,large,22771,94.29,19.78,94.21,94.44,94.53,20.27,0.24,Hiệu năng ổn định
+size,medium,55238,81.51,47.98,80.09,80.34,80.78,48.53,-0.73,Hiệu năng ổn định
+size,small,37114,54.34,32.24,52.74,53.39,53.79,31.2,-0.55,Tỷ trọng vật nhỏ lớn nhưng recall thấp -> Giới hạn độ phân giải model (imgsz=960) + nhãn
+occluded,False,50197,84.5,43.6,84.29,84.22,84.66,44.34,0.16,Hiệu năng ổn định
+occluded,True,64926,68.15,56.4,66.16,66.88,67.18,55.66,-0.97,Hiệu năng ổn định
+truncated,False,104072,74.2,90.4,72.99,73.36,73.72,0.0,-0.48,Hiệu năng ổn định
+truncated,True,11051,85.39,9.6,84.17,84.59,84.97,0.0,-0.42,Hiệu năng ổn định
+timeofday,dawn/dusk,9213,77.22,8.0,76.32,76.61,76.97,7.5,-0.25,Hiệu năng ổn định
+timeofday,daytime,65447,78.0,56.85,77.16,77.71,77.93,57.24,-0.07,Hiệu năng ổn định
+timeofday,night,40284,70.42,34.99,68.53,68.63,69.22,35.14,-1.2,Hiệu năng ổn định
+timeofday,undefined,179,73.18,0.16,72.07,72.63,73.18,0.11,0.0,Hiệu năng ổn định
+weather,clear,58641,73.43,50.94,71.96,72.33,72.78,50.39,-0.65,Hiệu năng ổn định
+weather,foggy,149,65.77,0.13,65.1,65.1,66.44,0.14,0.67,Điều kiện khó / bị che -> Thiếu mẫu khó đại diện (ưu tiên hard mining)
+weather,overcast,15436,79.21,13.41,78.28,78.75,78.96,14.07,-0.25,Hiệu năng ổn định
+weather,partly cloudy,9149,77.98,7.95,77.15,77.68,77.99,7.61,0.01,Hiệu năng ổn định
+weather,rainy,8327,73.65,7.23,71.87,72.29,72.78,6.89,-0.87,Hiệu năng ổn định
+weather,snowy,8942,75.78,7.77,74.51,74.92,75.2,7.9,-0.58,Hiệu năng ổn định
+weather,undefined,14479,77.57,12.58,77.22,77.38,77.55,13.0,-0.02,Hiệu năng ổn định

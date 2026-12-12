@@ -1,0 +1,41 @@
+{
+  "R1_E2_hard100": {
+    "total_gt_boxes": 115123,
+    "rescued_fn_to_tp": 1742,
+    "regressed_tp_to_fn": 3136,
+    "net_rescued": -1394,
+    "rescued_vru": 223,
+    "regressed_vru": 219,
+    "net_rescued_vru": 4,
+    "rescued_small": 779,
+    "base_fp_total": 15277,
+    "target_fp_total": 13957,
+    "fp_delta": -1320
+  },
+  "R2_R2_mix70_4k": {
+    "total_gt_boxes": 115123,
+    "rescued_fn_to_tp": 1659,
+    "regressed_tp_to_fn": 2622,
+    "net_rescued": -963,
+    "rescued_vru": 170,
+    "regressed_vru": 269,
+    "net_rescued_vru": -99,
+    "rescued_small": 798,
+    "base_fp_total": 15277,
+    "target_fp_total": 13428,
+    "fp_delta": -1849
+  },
+  "R3_R3_mix70_4k": {
+    "total_gt_boxes": 115123,
+    "rescued_fn_to_tp": 1833,
+    "regressed_tp_to_fn": 2381,
+    "net_rescued": -548,
+    "rescued_vru": 187,
+    "regressed_vru": 244,
+    "net_rescued_vru": -57,
+    "rescued_small": 858,
+    "base_fp_total": 15277,
+    "target_fp_total": 13639,
+    "fp_delta": -1638
+  }
+}

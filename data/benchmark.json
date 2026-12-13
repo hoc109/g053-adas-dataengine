@@ -1,0 +1,53 @@
+{
+ "model_label": "R3_R3_mix70_4k",
+ "pt_size_mb": 44.05,
+ "onnx_size_mb": 81.93,
+ "imgsz": 960,
+ "input_shape": [
+  "1",
+  "3",
+  "960",
+  "960"
+ ],
+ "output_shape": [
+  "1",
+  "9",
+  "18900"
+ ],
+ "nms_free_end2end": false,
+ "gpu_name": "NVIDIA A100-SXM4-40GB",
+ "benchmarks": [
+  {
+   "backend": "PyTorch FP32 (CUDA)",
+   "device": "NVIDIA A100-SXM4-40GB",
+   "mean_ms": 19.38,
+   "p50_ms": 19.29,
+   "p95_ms": 20.16,
+   "fps": 51.6
+  },
+  {
+   "backend": "PyTorch FP16 (CUDA)",
+   "device": "NVIDIA A100-SXM4-40GB",
+   "mean_ms": 23.27,
+   "p50_ms": 23.26,
+   "p95_ms": 23.99,
+   "fps": 43.0
+  },
+  {
+   "backend": "Ultralytics E2E FP16 (1280x720)",
+   "device": "NVIDIA A100-SXM4-40GB",
+   "mean_ms": 16.51,
+   "p50_ms": 16.51,
+   "p95_ms": 17.26,
+   "fps": 60.6
+  },
+  {
+   "backend": "ONNX Runtime FP32 (CPU)",
+   "device": "CPU",
+   "mean_ms": 314.89,
+   "p50_ms": 296.7,
+   "p95_ms": 378.92,
+   "fps": 3.2
+  }
+ ]
+}

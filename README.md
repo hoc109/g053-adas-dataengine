@@ -1,9 +1,24 @@
 # G053 · ADAS-DataEngine
-Bản triển khai cho Demo Day của Novation Assist. Mã nguồn nghiên cứu dựa trên nhánh `p1/round2-test-normal-demo`, mốc `c680154`. Repo này dùng riêng cho chạy thử. Giữ kho và các trọng số ở chế độ riêng tư.
 
-Chạy bằng Python 3.12 với `pip install -r requirements.txt`, sau đó `streamlit run streamlit_app.py`.
-Trên Streamlit Community Cloud dùng nhánh main và điểm vào streamlit_app.py. Ứng dụng dùng CPU, không cần GPU hoặc dịch vụ suy luận tính phí.
+Bản trình diễn nghiên cứu của nhóm Novation Assist, chuyển từ dashboard trên nhánh `p1/round2-test-normal-demo` tại `c680154`. Giữ kho GitHub và trọng số riêng tư. Đường dẫn cho người xem là [g053-adas-dataengine.streamlit.app](https://g053-adas-dataengine.streamlit.app/).
 
-Mô hình M0 và R3 được xuất sang ONNX, opset 17. Các tensor tích chập lớn lưu bằng FP16 và chuyển về FP32 khi chạy. Suy luận ảnh dùng cạnh dài 960 px, lọc NMS theo lớp ở IoU 0,5. Tám ảnh ví dụ có sẵn dự đoán từ hai mô hình này. Nút chạy lại sẽ tính lại dự đoán. Video mới được lấy mẫu tối đa tám khung với cạnh dài 640 px. Xuất CVAT chứa các dự đoán tự động để rà soát. Các chỉ số đánh giá gốc trên 9.972 ảnh lấy từ dữ liệu thực nghiệm của nhóm.
+Chạy bằng Python 3.12 trong thư mục này.
 
-Nguồn hình và nhãn nghiên cứu từ [BDD100K](https://www.bdd100k.com/). Mô hình dựa trên [Ultralytics YOLO](https://github.com/ultralytics/ultralytics). Đây là công cụ nghiên cứu, không dùng để điều khiển phương tiện.
+```sh
+python -m pip install -r requirements.txt
+python -m streamlit run streamlit_app.py
+```
+
+Streamlit Community Cloud dùng nhánh `main` và điểm vào `streamlit_app.py`. Trọng số ONNX chạy trên máy chủ CPU. Chỉ hai mô hình gần nhất được giữ trong bộ nhớ.
+
+## Giao diện và số liệu
+
+- Năm tab giữ trình tự trong bản nghiên cứu, gồm tổng quan, phân tích lỗi, kết quả, phòng Lab ảnh và video.
+- Thí nghiệm trên 9.972 ảnh kiểm thử dùng số liệu gốc của nhóm. Tập Test_hard có 7.108 ảnh và Test_normal có 2.864 ảnh. R3 có mAP@50 cao nhất ở mức 73,66%. R2 có điểm cao nhất trong số các mô hình đạt cả ba điều kiện phát hành.
+- Phòng Lab có 335 ảnh duy nhất, gồm các lựa chọn xuất hiện trong danh sách gốc theo lát cắt và ca cứu lỗi cùng 8 ảnh minh họa. Dữ liệu rà soát gồm 200 ảnh khó có đánh dấu bằng kết quả đối sánh. Nhóm chưa phân loại lỗi nhãn thủ công.
+- 9 mô hình M0, E0–E5, R2 và R3 được xuất từ các checkpoint thực nghiệm sang ONNX opset 17. Các tensor tích chập lớn lưu ở FP16, được chuyển về FP32 khi chạy. Ảnh và khung hình dùng cạnh dài 960 px, giữ tỉ lệ, lọc NMS theo lớp ở IoU 0,50. Kết quả có thể chênh lệch nhỏ so với PyTorch.
+- Ảnh tải lên tối đa 10 MB, 16 megapixel. Tệp CVAT 1.1 XML chứa nhãn thật nếu có và dự đoán của mô hình B.
+- Clip mẫu dùng 30 ảnh đầu trong danh sách ca cứu lỗi, tốc độ 2 ảnh/giây. Tùy chọn mặc định dùng dự đoán đã tính trước bằng 9 mô hình ONNX của bản này. Bỏ chọn để chạy lại trực tiếp. Video người dùng luôn chạy trực tiếp, tối đa 20 MB và 180 khung hình đầu, xử lý tuần tự. Tải được MP4 H.264 không âm thanh và bảng CSV. Các tệp tạm được dọn khi xử lý xong.
+- Bảng benchmark là kết quả nhóm đo trong môi trường thí nghiệm. Thời gian xử lý trực tiếp tùy tải CPU của máy chủ.
+
+Nguồn hình và nhãn nghiên cứu từ [BDD100K](https://www.bdd100k.com/). Mô hình dựa trên [Ultralytics YOLO](https://github.com/ultralytics/ultralytics). Chỉ sử dụng để nghiên cứu và kiểm thử, không dùng để điều khiển phương tiện.

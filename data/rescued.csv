@@ -1,0 +1,103 @@
+name,rescued,regressed,rescued_vru,regressed_vru,rescued_small,net_rescued,net_rescued_vru,base_fp,target_fp,fp_reduced,timeofday,weather,scene,n_boxes,n_small,has_rare
+b4aabd48-89db54e4.jpg,4,0,2,0,3,4,2,5,5,0,daytime,undefined,city street,41,17,False
+be3147c4-1f271e92.jpg,3,0,2,0,0,3,2,1,2,-1,daytime,undefined,city street,17,4,False
+b1f4491b-33824f31.jpg,3,1,3,1,0,2,2,2,1,1,daytime,partly cloudy,city street,41,11,True
+ba9f23d8-741fa7f7.jpg,2,0,2,0,0,2,2,1,0,1,night,clear,residential,4,0,False
+bbc4e74d-7ae9336b.jpg,2,0,2,0,0,2,2,3,2,1,night,clear,city street,8,1,True
+c4353b9c-9d50cbe9.jpg,2,0,2,0,0,2,2,10,9,1,daytime,overcast,city street,27,9,False
+b44ee0ec-a0786e4c.jpg,2,0,2,0,0,2,2,0,0,0,daytime,clear,city street,8,0,False
+bcae6e67-059fedea.jpg,2,0,2,0,1,2,2,2,2,0,daytime,overcast,city street,21,9,False
+c62ba5b8-9119eae7.jpg,2,0,2,0,1,2,2,2,3,-1,daytime,clear,city street,15,7,False
+bea02fed-c120c91d.jpg,2,1,2,0,0,1,2,5,7,-2,daytime,partly cloudy,city street,8,2,False
+c4adecb8-62235513.jpg,3,0,1,0,0,3,1,8,8,0,daytime,undefined,city street,18,2,True
+c0a7a9dc-7762bc0e.jpg,3,0,1,0,3,3,1,1,2,-1,daytime,undefined,city street,22,7,True
+b42fdaf1-0925c561.jpg,2,0,1,0,2,2,1,2,1,1,daytime,overcast,city street,4,2,False
+b641595b-ab8e24d2.jpg,2,0,1,0,0,2,1,2,1,1,daytime,undefined,city street,5,0,True
+b7bfad97-89e3ef28.jpg,2,0,1,0,0,2,1,3,2,1,dawn/dusk,clear,city street,28,13,False
+b8a135c9-d4ff358a.jpg,2,0,1,0,1,2,1,2,1,1,daytime,snowy,city street,10,3,False
+bbdfa37f-a37db6bd.jpg,2,0,1,0,1,2,1,3,2,1,daytime,clear,city street,6,1,True
+bff2ee41-90d20c1a.jpg,2,0,1,0,1,2,1,6,5,1,daytime,undefined,city street,16,4,True
+c78f9fc6-024da644.jpg,2,0,1,0,1,2,1,2,1,1,daytime,overcast,residential,9,5,False
+c837d2ef-25f73789.jpg,2,0,1,0,2,2,1,3,2,1,daytime,clear,city street,15,7,True
+c8bd76fd-1fda46a5.jpg,2,0,1,0,1,2,1,5,4,1,daytime,snowy,city street,15,4,False
+c96e0b6a-7d3c5b31.jpg,2,0,1,0,0,2,1,2,1,1,daytime,undefined,city street,10,0,True
+ba4bcdc5-fe7847d3.jpg,2,0,1,0,1,2,1,1,1,0,daytime,snowy,city street,18,6,True
+bae32983-ef4277dc.jpg,2,0,1,0,0,2,1,2,2,0,night,clear,city street,12,1,False
+bfe8b400-4f8084c2.jpg,2,0,1,0,1,2,1,0,0,0,night,clear,city street,20,5,False
+c44e7068-5dafd017.jpg,2,0,1,0,0,2,1,2,2,0,daytime,snowy,city street,17,1,True
+c99a4baf-daaaed61.jpg,2,0,1,0,1,2,1,3,3,0,daytime,clear,city street,12,3,False
+ca2ba838-fdddb1fb.jpg,2,1,2,1,0,1,1,7,5,2,daytime,overcast,city street,24,1,False
+b74fa71d-b72c24a3.jpg,2,1,2,1,1,1,1,5,4,1,dawn/dusk,undefined,city street,29,6,True
+c26c1352-5e1c2fe2.jpg,2,1,1,0,1,1,1,6,5,1,daytime,snowy,city street,18,7,False
+b32f48c8-410503d5.jpg,2,1,1,0,0,1,1,2,2,0,night,clear,city street,12,2,False
+c33700f7-08262a44.jpg,2,1,1,0,2,1,1,2,2,0,daytime,overcast,city street,22,6,True
+ba2e8260-2f6c9b36.jpg,2,1,1,0,1,1,1,1,2,-1,daytime,undefined,city street,22,13,True
+b2de938e-84eab379.jpg,1,0,1,0,0,1,1,6,3,3,daytime,partly cloudy,city street,20,11,True
+c5b2506d-b5774e49.jpg,1,0,1,0,1,1,1,7,4,3,daytime,undefined,city street,33,11,True
+b45f01c5-85bc12e8.jpg,1,0,1,0,0,1,1,4,2,2,daytime,rainy,city street,19,4,True
+bbce5b2c-df2c682b.jpg,1,0,1,0,0,1,1,6,4,2,dawn/dusk,overcast,city street,15,3,False
+b4301c7b-735da0d0.jpg,1,0,1,0,0,1,1,1,0,1,daytime,overcast,city street,12,2,True
+b43bcc83-c97d569e.jpg,1,0,1,0,1,1,1,3,2,1,daytime,partly cloudy,city street,18,8,True
+b44a71bf-712b4538.jpg,1,0,1,0,0,1,1,2,1,1,daytime,partly cloudy,city street,15,2,True
+b5dd20c5-4e1112c7.jpg,1,0,1,0,0,1,1,3,2,1,night,clear,city street,21,2,True
+b5e3b8c6-cdc3804c.jpg,1,0,1,0,0,1,1,2,1,1,night,clear,city street,15,5,False
+b60011a3-7449f997.jpg,1,0,1,0,0,1,1,3,2,1,night,clear,city street,17,3,False
+b803d91d-64200a2d.jpg,1,0,1,0,1,1,1,11,10,1,daytime,snowy,city street,19,5,False
+bd1b8b79-eb8f047f.jpg,1,0,1,0,1,1,1,1,0,1,night,rainy,city street,11,5,False
+bdba96db-510677bf.jpg,1,0,1,0,0,1,1,3,2,1,night,clear,city street,12,6,True
+bdf33dc4-ae128055.jpg,1,0,1,0,0,1,1,4,3,1,night,clear,city street,29,1,True
+bf0b4238-302c2ca1.jpg,1,0,1,0,0,1,1,1,0,1,night,clear,city street,6,1,False
+c01eddca-7c14637e.jpg,1,0,1,0,1,1,1,1,0,1,dawn/dusk,rainy,city street,10,3,True
+c0a7fac6-3b412647.jpg,1,0,1,0,1,1,1,4,3,1,daytime,rainy,city street,25,9,True
+c37b9726-caffaa65.jpg,1,0,1,0,0,1,1,3,2,1,daytime,snowy,city street,23,6,True
+c66202a8-69baf495.jpg,1,0,1,0,0,1,1,6,5,1,night,undefined,city street,19,6,True
+b388f9b2-a91718d0.jpg,1,0,1,0,1,1,1,0,0,0,night,clear,city street,6,1,False
+b44f2475-c80a51b7.jpg,1,0,1,0,0,1,1,1,1,0,daytime,snowy,residential,14,3,False
+b6a146ff-7491aafb.jpg,1,0,1,0,0,1,1,1,1,0,night,clear,city street,14,4,False
+b817df43-48a371e7.jpg,1,0,1,0,1,1,1,2,2,0,daytime,rainy,residential,16,8,False
+b8f2d63d-6aac4195.jpg,1,0,1,0,1,1,1,0,0,0,daytime,rainy,city street,6,1,False
+ba479cb3-1909b5d7.jpg,1,0,1,0,1,1,1,0,0,0,daytime,snowy,residential,12,3,True
+bb57d41c-506beec8.jpg,1,0,1,0,0,1,1,1,1,0,night,snowy,city street,3,2,False
+bba94727-03cd03e0.jpg,1,0,1,0,0,1,1,3,3,0,night,clear,city street,14,5,False
+bd3bd3ab-95751d80.jpg,1,0,1,0,0,1,1,1,1,0,night,clear,city street,16,1,False
+bfdd9ffd-82f78be7.jpg,1,0,1,0,1,1,1,3,3,0,daytime,rainy,city street,24,9,True
+c009571d-dec7e775.jpg,1,0,1,0,0,1,1,4,4,0,night,clear,city street,9,0,False
+c1f8d9b3-e7a69cc0.jpg,1,0,1,0,0,1,1,2,2,0,night,clear,city street,7,0,False
+c2201fab-cbe7ff17.jpg,1,0,1,0,0,1,1,0,0,0,night,clear,city street,18,4,True
+c4a2accd-bd3e878a.jpg,1,0,1,0,0,1,1,3,3,0,daytime,snowy,city street,17,1,False
+c77c73fc-eb090c8e.jpg,1,0,1,0,0,1,1,1,1,0,night,clear,city street,14,4,True
+c93364f2-95b285aa.jpg,1,0,1,0,0,1,1,1,1,0,daytime,snowy,city street,14,3,True
+c9a03aa8-301aafe7.jpg,1,0,1,0,1,1,1,2,2,0,night,overcast,city street,21,10,True
+b6c22033-a2105050.jpg,1,0,1,0,0,1,1,2,3,-1,daytime,snowy,city street,20,8,False
+ba9ac2e8-67f85af0.jpg,1,0,1,0,0,1,1,3,4,-1,night,snowy,residential,13,5,False
+bb2c5719-1244dd67.jpg,1,0,1,0,0,1,1,2,3,-1,daytime,rainy,city street,8,3,False
+bdae464f-1fc229cc.jpg,1,0,1,0,0,1,1,0,1,-1,night,clear,city street,11,1,False
+c63bf933-0514a263.jpg,1,0,1,0,0,1,1,2,3,-1,night,clear,city street,11,5,False
+c022f361-3ffdbe53.jpg,1,1,1,0,0,0,1,3,0,3,night,clear,city street,15,3,False
+c253f19a-40117192.jpg,1,1,1,0,0,0,1,3,1,2,night,rainy,city street,13,0,False
+bee6f1ed-d591156d.jpg,1,1,1,0,0,0,1,1,1,0,night,rainy,city street,13,7,False
+c6a94213-9e85fba1.jpg,1,1,1,0,0,0,1,3,4,-1,daytime,rainy,residential,16,5,True
+b9c11ffc-8c6c2eb0.jpg,3,0,0,0,0,3,0,4,1,3,night,clear,city street,19,2,False
+b255cd6c-82c804d4.jpg,3,0,0,0,0,3,0,4,2,2,night,snowy,city street,10,0,True
+baf1c81c-d909d4dc.jpg,3,0,0,0,1,3,0,4,3,1,night,clear,city street,17,8,False
+b237db93-fab44bf2.jpg,3,0,0,0,2,3,0,4,4,0,daytime,snowy,highway,16,6,False
+b4654b11-fc1af85a.jpg,3,0,0,0,0,3,0,1,1,0,night,clear,city street,10,2,False
+c13b9590-492e626a.jpg,3,0,0,0,1,3,0,5,5,0,night,clear,city street,12,3,True
+bae4f394-24bc3bbe.jpg,3,0,0,0,0,3,0,1,2,-1,night,snowy,city street,10,0,False
+ca3165e0-3a330c98.jpg,3,1,0,0,1,2,0,1,1,0,night,clear,city street,18,8,False
+c0b7212e-40f23e1e.jpg,2,0,0,0,2,2,0,4,2,2,daytime,rainy,city street,18,6,True
+c1f35f18-3c5f84a8.jpg,2,0,0,0,1,2,0,3,1,2,night,clear,city street,13,4,False
+c4327604-039da856.jpg,2,0,0,0,0,2,0,3,1,2,night,clear,city street,13,2,True
+c57c1efb-d906271a.jpg,2,0,0,0,1,2,0,4,2,2,night,clear,city street,12,4,False
+c5a4ccc0-2bc61efc.jpg,2,0,0,0,0,2,0,4,2,2,night,clear,highway,17,7,False
+bab48a4e-2f184c90.jpg,2,0,0,0,2,2,0,1,0,1,night,snowy,residential,3,2,False
+b873c993-1d508f5a.jpg,2,0,0,0,0,2,0,3,3,0,daytime,snowy,city street,17,1,True
+bde48a59-81b1f93a.jpg,2,0,0,0,1,2,0,4,4,0,daytime,snowy,residential,17,5,True
+c9bdd74a-9dc0ad2e.jpg,2,0,0,0,2,2,0,1,1,0,daytime,rainy,city street,17,3,True
+b4b7133e-f6650d64.jpg,2,0,0,0,2,2,0,2,3,-1,daytime,rainy,highway,18,8,False
+b7711ddf-0f0035a8.jpg,2,0,0,0,1,2,0,3,4,-1,daytime,snowy,highway,19,5,False
+b9d34460-40ed613e.jpg,2,0,0,0,2,2,0,0,1,-1,daytime,rainy,residential,14,5,False
+c37b9726-6e562435.jpg,2,0,0,0,1,2,0,1,2,-1,daytime,snowy,city street,22,9,False
+c4402b90-b65a2393.jpg,3,2,0,0,1,1,0,1,0,1,daytime,snowy,city street,20,4,True
+b7a9b166-a7b6abec.jpg,2,1,0,0,0,1,0,3,1,2,daytime,snowy,city street,15,1,False
+c5ca1272-a926594c.jpg,2,1,1,1,1,1,0,3,1,2,dawn/dusk,snowy,city street,18,8,True

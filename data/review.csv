@@ -1,201 +1,101 @@
 rank,name,hard_score,timeofday,weather,n_boxes,n_fn,n_fp,n_clsconf,label_issue,note
-1,8d091799-5c28a01c.jpg,7.475331726253499,night,clear,49,29,10,0,,
-2,3100e8a0-baaeb277.jpg,6.839443434428656,daytime,clear,17,11,0,1,,
-3,20a22b8a-22544ea2.jpg,6.811830756981419,night,clear,15,12,0,7,,
-4,77622219-fac88636.jpg,6.164117674816669,night,clear,11,11,6,2,,
-5,0af07355-56e42b91.jpg,5.952132980033571,daytime,undefined,10,7,1,3,,
-6,2eb8f860-675294f5.jpg,5.318286599100704,daytime,undefined,34,17,5,5,,
-7,3ef7bb72-f5d465ea.jpg,4.862679102559392,dawn/dusk,clear,10,6,3,4,,
-8,76789cf3-03f67495.jpg,4.819856818751737,night,clear,22,11,4,0,,
-9,351e2c4f-fbe8d451.jpg,4.726132438080606,night,clear,22,7,6,3,,
-10,07ff4e00-cf1132c1.jpg,4.723036081833703,daytime,overcast,19,10,1,3,,
-11,5581cf63-e5b367c9.jpg,4.665391477296378,daytime,undefined,33,17,7,1,,
-12,b0fa33cf-8d19d416.jpg,4.664880973557988,daytime,undefined,36,17,4,0,,
-13,a1babb9f-5baef01e.jpg,4.614748497584737,daytime,rainy,22,8,3,1,,
-14,83544d3d-d0bb95fa.jpg,4.569311064624889,daytime,undefined,6,5,0,2,,
-15,11577eed-53fb5e4d.jpg,4.567311523871451,daytime,undefined,25,12,6,0,,
-16,2ca868dc-6887f5d1.jpg,4.467018217179248,daytime,clear,6,6,2,0,,
-17,56d9d586-af9e8197.jpg,4.422284408901991,daytime,clear,34,17,2,1,,
-18,a5b7adfe-e74cba0a.jpg,4.373115420882916,daytime,partly cloudy,19,11,4,2,,
-19,ad519a6f-0c3c6c2b.jpg,4.363251041664326,night,clear,22,11,4,4,,
-20,a216d865-7a35b75d.jpg,4.351154167762598,daytime,clear,9,6,5,0,,
-21,430c4b0f-0c4a91a5.jpg,4.305246212854248,daytime,clear,19,10,4,1,,
-22,1a63c3c1-d2545a08.jpg,4.298819958879475,daytime,clear,16,11,3,0,,
-23,1ec47c1b-d6fac60e.jpg,4.281899475886102,daytime,clear,14,5,0,0,,
-24,6b7feb1a-baf7d8be.jpg,4.269810308382705,daytime,snowy,47,18,3,0,,
-25,9dae198b-c27b52fd.jpg,4.180492305052134,night,clear,5,5,1,1,,
-26,38856657-00f8d4e3.jpg,4.1466623603555135,daytime,partly cloudy,34,16,5,1,,
-27,80b3fc35-c3496b02.jpg,4.140425724353155,daytime,overcast,36,15,4,3,,
-28,2ca868dc-23ece425.jpg,4.108982355737159,daytime,clear,6,6,0,0,,
-29,5c578a8e-42e4c06e.jpg,4.106562683801551,daytime,overcast,33,15,0,0,,
-30,88d7aa59-0c259c1d.jpg,4.09767183965176,dawn/dusk,overcast,20,10,2,0,,
-31,7ee9cedb-2a1f1c77.jpg,4.095105020611933,daytime,partly cloudy,13,7,0,3,,
-32,54e31991-4ade615e.jpg,4.094453873374763,night,clear,8,5,3,0,,
-33,9003a51f-f4690f73.jpg,4.080565752010524,daytime,clear,10,3,6,2,,
-34,224cedaf-adcd9614.jpg,4.079304600016283,dawn/dusk,undefined,25,15,3,2,,
-35,6de41b44-c793e975.jpg,4.071789264661237,daytime,partly cloudy,25,14,0,1,,
-36,228330f4-1199dc8d.jpg,4.067367891294661,daytime,partly cloudy,27,14,0,1,,
-37,9a89fb55-e4060e1d.jpg,4.06727336992956,daytime,partly cloudy,12,6,3,2,,
-38,7cdbd0bf-b192b641.jpg,4.067023715948813,daytime,undefined,10,6,0,3,,
-39,aff5ee2d-8a039c82.jpg,4.057701754346812,daytime,undefined,20,8,8,0,,
-40,315a80c6-810a46dd.jpg,4.033691722142471,daytime,clear,29,15,4,1,,
-41,65b76048-04d06183.jpg,4.014713409248223,daytime,undefined,24,14,3,3,,
-42,428f2b79-f2209431.jpg,3.929610400372748,night,clear,10,6,1,3,,
-43,55616678-4e4775ca.jpg,3.917696299999279,daytime,partly cloudy,10,7,6,2,,
-44,5325fe9a-33dcab7d.jpg,3.9108404087064015,daytime,clear,46,20,3,0,,
-45,18285276-becaf072.jpg,3.889421567979004,night,snowy,14,7,1,2,,
-46,3cb08f5b-bef1e740.jpg,3.8787914094223335,daytime,overcast,32,12,3,1,,
-47,8a562a98-d2867d94.jpg,3.872380764196732,dawn/dusk,snowy,6,4,3,1,,
-48,21f2ef7f-941510cb.jpg,3.867837494418211,daytime,undefined,28,15,5,2,,
-49,21ef1092-547a6c60.jpg,3.8665062195367534,daytime,overcast,26,15,1,0,,
-50,573d57ae-83d418aa.jpg,3.84869795011629,dawn/dusk,overcast,6,5,0,4,,
-51,46ff330c-79989d09.jpg,3.832674320636759,daytime,undefined,30,10,6,0,,
-52,605381b5-9b9fd726.jpg,3.8229658358038057,undefined,rainy,7,7,0,1,,
-53,63e2e460-56d94468.jpg,3.820397847225374,daytime,undefined,33,14,3,1,,
-54,58863605-132f233f.jpg,3.82009090400208,dawn/dusk,undefined,19,12,2,0,,
-55,2f78a740-ac9fd485.jpg,3.804172481430768,daytime,undefined,13,8,3,3,,
-56,a3a0f34f-45006c12.jpg,3.8038793609429287,daytime,overcast,11,5,3,1,,
-57,8f31ad3a-928becae.jpg,3.8015950011985553,night,clear,23,13,2,1,,
-58,1a07eecb-6de57c5c.jpg,3.794229842363797,daytime,rainy,37,13,5,1,,
-59,543cffd7-f5ef9d2c.jpg,3.7699740812657017,dawn/dusk,overcast,14,7,2,2,,
-60,4781d4e3-f40f9e8b.jpg,3.766076080868892,dawn/dusk,undefined,22,10,2,0,,
-61,7609cb88-3349196f.jpg,3.764175317538221,night,clear,20,11,5,0,,
-62,3dfe97a6-5c1edf99.jpg,3.732953286204818,daytime,clear,12,7,4,2,,
-63,ac7b2845-fd514af7.jpg,3.72240485378358,daytime,overcast,28,8,6,4,,
-64,60a578a9-2721826d.jpg,3.721953229260713,daytime,undefined,21,9,1,3,,
-65,3e901784-8e726f46.jpg,3.72101987419121,daytime,undefined,18,9,1,0,,
-66,00c29c52-f9524f1e.jpg,3.715116263499869,daytime,overcast,19,7,3,1,,
-67,42d2dbbd-cae51954.jpg,3.708653179088296,daytime,overcast,9,4,1,1,,
-68,b1aa1671-0c1a43bd.jpg,3.692110693926879,daytime,overcast,33,11,1,0,,
-69,588c2e0c-33e7c0d0.jpg,3.675677501759811,daytime,clear,26,13,1,0,,
-70,15b611fa-a78daa23.jpg,3.661997045532797,dawn/dusk,partly cloudy,8,2,1,2,,
-71,7cc75f1e-5329ed94.jpg,3.6578600783332815,daytime,overcast,37,10,9,0,,
-72,8a6171db-70ef5190.jpg,3.652716053431924,daytime,undefined,25,8,4,1,,
-73,87b5bbd7-cf0ddfd9.jpg,3.6353411617121214,daytime,clear,4,2,2,2,,
-74,0cef5379-488f05b6.jpg,3.621573768837512,dawn/dusk,undefined,32,15,1,0,,
-75,2074b19a-58e05d02.jpg,3.619301759469821,daytime,clear,26,10,2,1,,
-76,a2c906ad-0c7de904.jpg,3.618252205330147,daytime,overcast,19,8,3,1,,
-77,1154eff3-8d3d8564.jpg,3.5976935654500344,night,clear,22,7,5,0,,
-78,98ae55ec-9b97762e.jpg,3.588389688105131,night,rainy,17,7,10,0,,
-79,15569b20-48e496f5.jpg,3.586361573824868,daytime,undefined,39,13,5,0,,
-80,2ca868dc-9215ca32.jpg,3.571726953300889,dawn/dusk,clear,24,9,3,2,,
-81,8612ad4f-6fe97e60.jpg,3.569478289569748,undefined,undefined,4,2,0,2,,
-82,31f03d27-ca186114.jpg,3.5689743812439803,daytime,rainy,15,5,1,3,,
-83,5f9f83e0-ad13c808.jpg,3.565396520696618,dawn/dusk,clear,1,1,0,2,,
-84,87ca2979-da874eeb.jpg,3.5584564549593134,daytime,overcast,29,13,3,0,,
-85,95ebd7d6-4a6119be.jpg,3.5546492902526032,daytime,undefined,22,11,2,0,,
-86,9d121b3d-083909b3.jpg,3.554354160382058,daytime,overcast,11,4,1,1,,
-87,6a36991f-5f380c0d.jpg,3.5472764781239885,night,clear,41,15,5,0,,
-88,4ce27116-2695d66c.jpg,3.531822373328851,night,clear,17,7,7,0,,
-89,88ac8b68-901556a7.jpg,3.530697933945849,dawn/dusk,overcast,7,2,2,2,,
-90,395b6a26-159cb4bb.jpg,3.5204149079779503,daytime,undefined,11,7,2,4,,
-91,51574942-81da1ac9.jpg,3.515804018951159,daytime,undefined,33,12,4,1,,
-92,42f355a7-44f9a0ff.jpg,3.5154439464056177,daytime,overcast,8,4,1,2,,
-93,717ede6a-17ab6829.jpg,3.507077439221316,dawn/dusk,clear,16,7,2,2,,
-94,2cb60d11-f6e01d18.jpg,3.496439009627595,daytime,clear,18,7,2,2,,
-95,4d97e3fb-4131de11.jpg,3.493359732449411,daytime,undefined,18,8,3,0,,
-96,2a930317-df39a668.jpg,3.490826123433864,daytime,undefined,18,5,5,1,,
-97,55125a9b-72aeff46.jpg,3.488193745077286,daytime,undefined,16,7,5,1,,
-98,705c6dce-2f73d5f8.jpg,3.483240481867081,daytime,snowy,4,2,0,2,,
-99,4460b3df-2ec59647.jpg,3.467621074649006,dawn/dusk,clear,23,15,0,1,,
-100,6ad71608-e30f2804.jpg,3.462182988126328,dawn/dusk,undefined,23,8,9,1,,
-101,4024355e-8a76d3ed.jpg,3.460435250018948,daytime,snowy,15,6,1,1,,
-102,806c9e5d-a4dc34cd.jpg,3.459899444756706,daytime,snowy,16,10,1,0,,
-103,4e767430-456e7cf7.jpg,3.453102442689873,daytime,overcast,17,7,0,3,,
-104,7f41fc37-b10428d9.jpg,3.4488036713161754,night,snowy,6,2,2,1,,
-105,1d2090ea-cbadb16d.jpg,3.4452282937375127,night,clear,8,3,10,0,,
-106,5250cae5-d9564ae3.jpg,3.4425205826566434,daytime,snowy,24,7,7,2,,
-107,4d52c454-ade521e5.jpg,3.4408455162307856,daytime,snowy,29,14,3,2,,
-108,6f8412a9-6bf9e10f.jpg,3.4382290119094674,daytime,rainy,19,9,2,1,,
-109,8946b58e-c647c798.jpg,3.4367870665532787,daytime,snowy,12,6,5,0,,
-110,5479fb8a-39c4f752.jpg,3.432212722587664,daytime,partly cloudy,32,12,2,1,,
-111,242a5c7a-06245ee0.jpg,3.4152728630708,daytime,undefined,13,7,4,0,,
-112,b065946a-0fb1b9e4.jpg,3.399267006550304,daytime,undefined,16,4,2,1,,
-113,9237ddec-e9f14124.jpg,3.3914726363763688,daytime,partly cloudy,17,5,2,1,,
-114,2a253698-e5d5dcb2.jpg,3.387586784218344,daytime,partly cloudy,16,5,2,4,,
-115,4ac4e841-c58e2e03.jpg,3.384126609092416,daytime,undefined,10,6,0,1,,
-116,987f7120-0a68e208.jpg,3.380928771798573,night,rainy,12,7,1,0,,
-117,0814c9ab-a1ba9412.jpg,3.3743520227732398,daytime,snowy,13,3,5,0,,
-118,0e1a7d00-b7638853.jpg,3.362749888451847,daytime,undefined,24,8,1,5,,
-119,2dc83489-d56ac338.jpg,3.36197529597304,daytime,clear,19,4,5,2,,
-120,3d504e20-f0cd7fa8.jpg,3.3563646314768603,daytime,clear,16,6,4,2,,
-121,6095aaf6-d33c970a.jpg,3.354286778666109,daytime,snowy,10,7,4,0,,
-122,6b4b0aa9-7270c14e.jpg,3.3491566005735023,night,clear,5,1,7,0,,
-123,b180400c-55e8cfd8.jpg,3.330771245691221,daytime,clear,13,5,4,2,,
-124,45ec9d4f-36d2a154.jpg,3.3276548018191816,daytime,undefined,14,9,0,4,,
-125,77f810c4-f82a02fa.jpg,3.3275633035072163,daytime,snowy,5,3,3,1,,
-126,3d7caf85-a91f8e38.jpg,3.3274507661507746,daytime,overcast,7,5,0,2,,
-127,6b67b12a-7123fbcd.jpg,3.3259124568096183,daytime,rainy,6,4,0,0,,
-128,7915a908-bc41e9d6.jpg,3.3119447650413907,daytime,snowy,16,4,2,1,,
-129,22c8b610-5915c474.jpg,3.3063642796871098,daytime,overcast,18,6,2,2,,
-130,60b1e4f3-05667801.jpg,3.305825428894369,daytime,partly cloudy,29,14,1,0,,
-131,1d055f0d-a6223073.jpg,3.3055858772412767,night,clear,22,9,0,2,,
-132,047e4de8-a8e6dcf4.jpg,3.3055521959712046,daytime,overcast,13,5,3,0,,
-133,49d15e3e-18a74e3f.jpg,3.304237256352315,daytime,clear,8,5,0,3,,
-134,084c910c-2a1b87c0.jpg,3.302837355354939,daytime,clear,17,6,3,2,,
-135,a017e05c-27abf6e7.jpg,3.302144670515898,daytime,undefined,20,10,1,2,,
-136,8282c02b-72b6f5cd.jpg,3.3011197265418244,daytime,clear,7,3,2,0,,
-137,30aeb6eb-d4b71210.jpg,3.294332405234821,daytime,undefined,26,6,2,2,,
-138,1d092676-d1d3ad6b.jpg,3.290652371711943,daytime,undefined,23,9,1,1,,
-139,458503c5-6c7d2658.jpg,3.290132781720112,daytime,undefined,15,5,5,3,,
-140,09f23136-817bff87.jpg,3.2893643740377065,daytime,overcast,23,11,3,2,,
-141,6c6627ea-1cb031d9.jpg,3.2877450392543506,daytime,clear,27,6,4,0,,
-142,1eef3e68-6c0fbc27.jpg,3.285483033068535,daytime,rainy,25,10,0,1,,
-143,692fd125-b034ac2f.jpg,3.278215444291679,daytime,snowy,16,7,2,1,,
-144,89116b3a-9f42fd53.jpg,3.275108121288321,daytime,snowy,23,7,2,3,,
-145,88fce8bc-f96e9f2f.jpg,3.2713252678467994,night,clear,15,6,7,0,,
-146,671283fd-25fc71e6.jpg,3.2656555973811807,night,clear,5,3,2,1,,
-147,0e0b757e-5ae5c02c.jpg,3.26355448799009,night,clear,10,2,8,0,,
-148,762484aa-b88641f5.jpg,3.257231340647341,daytime,clear,38,15,2,0,,
-149,7e5568e2-823e9187.jpg,3.2531048275999472,daytime,overcast,7,4,1,1,,
-150,2a74f2a5-3b02884e.jpg,3.245524806007785,night,clear,3,1,9,0,,
-151,2f1c3771-2e2e8fc3.jpg,3.242607950645332,daytime,overcast,17,7,2,0,,
-152,0809c16f-8645203c.jpg,3.2423297195493963,daytime,clear,33,15,8,0,,
-153,046056d9-70e4bbb6.jpg,3.2415225948962525,daytime,undefined,8,3,2,1,,
-154,a7655c99-0e7e818a.jpg,3.232636118006025,daytime,clear,11,2,4,1,,
-155,7b4b1bcf-882e35ad.jpg,3.232434088456109,daytime,undefined,29,11,1,1,,
-156,355f56e4-79270c66.jpg,3.2314764856438805,daytime,undefined,33,7,4,0,,
-157,52798e5e-18898d0f.jpg,3.23050906478909,night,clear,20,8,5,1,,
-158,0723c4dd-6d50a276.jpg,3.224462685313635,daytime,snowy,27,11,8,1,,
-159,06939285-f98cafe6.jpg,3.223733862965686,daytime,clear,27,9,3,1,,
-160,8e044333-647dd166.jpg,3.214231310056705,daytime,undefined,21,6,4,2,,
-161,ae0bc9f5-851b22a0.jpg,3.2127423776748723,daytime,undefined,14,5,6,1,,
-162,6adad016-f8256fcd.jpg,3.210095583995419,daytime,snowy,10,5,3,0,,
-163,7957a7ba-5c5b7bbb.jpg,3.2082994594742944,daytime,clear,33,17,3,0,,
-164,62d4f280-b6ffc641.jpg,3.205804929489182,daytime,undefined,19,9,3,0,,
-165,80658610-e01c1287.jpg,3.2056391591505498,daytime,rainy,9,3,8,1,,
-166,2d89f625-e2456491.jpg,3.199945419254845,dawn/dusk,clear,14,8,2,2,,
-167,1243f961-478aea57.jpg,3.1948600907777416,daytime,clear,14,8,1,2,,
-168,afc8f101-899fc72b.jpg,3.189445398767976,night,clear,17,6,4,1,,
-169,140e26ab-2bd73720.jpg,3.1872665721593028,daytime,snowy,20,7,3,2,,
-170,6dbb5896-ec227e1a.jpg,3.1868744045959403,night,undefined,21,9,6,0,,
-171,63a626a0-711a9450.jpg,3.1844150914397105,daytime,undefined,11,2,11,0,,
-172,2105466b-78c8ad0b.jpg,3.184012527698622,daytime,snowy,2,1,4,1,,
-173,074496ba-19237a5b.jpg,3.178484982830227,daytime,rainy,28,12,0,0,,
-174,6f17d480-198841db.jpg,3.177925948135615,daytime,overcast,5,3,1,0,,
-175,2f26b25d-13acc174.jpg,3.1769087810778904,night,clear,24,7,3,0,,
-176,78f5aefc-15586d0d.jpg,3.1740142959152067,daytime,undefined,7,4,0,2,,
-177,0bcc752f-fd302777.jpg,3.172667412114658,daytime,clear,16,5,1,0,,
-178,3a7a8627-44bb08f1.jpg,3.172389114887132,daytime,snowy,20,10,3,3,,
-179,61ca64c5-bbffe74c.jpg,3.167481823691785,daytime,clear,12,5,7,0,,
-180,79bb5311-7353c2e6.jpg,3.165549290277893,night,clear,24,12,3,0,,
-181,00618cec-3bc5573e.jpg,3.161879702417961,daytime,clear,18,10,2,1,,
-182,8cfbe1bc-eac1131e.jpg,3.1611312663663163,daytime,undefined,20,9,1,1,,
-183,629557db-5653bc22.jpg,3.1576858203223432,daytime,clear,21,8,2,1,,
-184,363771c2-6a349c65.jpg,3.156005162240739,daytime,undefined,18,10,2,0,,
-185,ac756fd5-f29c8f05.jpg,3.1555464407519302,night,clear,6,3,1,0,,
-186,2a88b02c-d494b2f3.jpg,3.154639272383292,daytime,clear,17,10,1,2,,
-187,16431811-868d437c.jpg,3.1544159555352627,daytime,undefined,23,11,1,2,,
-188,25fb7e7c-97133621.jpg,3.143093356812561,daytime,overcast,4,3,4,0,,
-189,54f9ae23-c6b894c5.jpg,3.140844118777028,night,clear,22,8,2,2,,
-190,ad9f7908-b3784f0f.jpg,3.139528334914401,daytime,clear,19,6,7,1,,
-191,3eb61610-e66f9409.jpg,3.13432910560059,night,rainy,22,9,3,2,,
-192,23fbd58b-dd9f93ba.jpg,3.1314714008806965,night,clear,15,6,1,0,,
-193,735d829a-cae1532a.jpg,3.1313738958088044,night,clear,23,12,4,1,,
-194,26d0ee8b-0af9baa1.jpg,3.1284502300270227,night,clear,18,9,9,0,,
-195,5d23ba05-62bf1a21.jpg,3.1265166849450834,dawn/dusk,clear,14,7,2,0,,
-196,686f85a0-6eb9dad0.jpg,3.12459197464652,daytime,clear,16,8,5,0,,
-197,802ad4e3-3125440a.jpg,3.11946608935165,daytime,rainy,24,10,6,0,,
-198,5c25d741-f29b9225.jpg,3.1123569937804,daytime,snowy,26,14,4,0,,
-199,58131720-2650d978.jpg,3.109900972751481,daytime,overcast,21,9,5,0,,
-200,3e276395-5aa2f938.jpg,3.1053570144327343,night,snowy,14,5,4,0,,
+1,8d091799-5c28a01c.jpg,7.475331726253499,night,clear,49,29,10,0,y,Thiếu nhãn GT: nhiều người đi bộ thật ở Times Square ban đêm chưa được gán nhãn (FP đỏ trùng người) và box chồng dày
+2,3100e8a0-baaeb277.jpg,6.839443434428656,daytime,clear,17,11,0,1,n,Lỗi model: hàng dài 9 xe buýt trường học đỗ xếp lớp ở xa góc phải bị che khuất một phần
+3,20a22b8a-22544ea2.jpg,6.811830756981419,night,clear,15,12,0,7,n,"Lỗi model: ban đêm thiếu sáng dưới cầu vượt, bỏ sót và nhầm class dãy xe tải USPS đỗ san sát"
+4,77622219-fac88636.jpg,6.164117674816669,night,clear,11,11,6,2,n,"Lỗi model: ban đêm rất tối dưới cầu vượt, bỏ sót dãy xe tải đỗ xa và báo nhầm ánh đèn trần"
+5,0af07355-56e42b91.jpg,5.952132980033571,daytime,undefined,10,7,1,3,y,Sai class GT: xe van/tải giao hàng đỗ dọc đường bị GT gán nhầm thành bus khiến model nhận đúng truck/car bị phạt
+6,2eb8f860-675294f5.jpg,5.318286599100704,daytime,undefined,34,17,5,5,y,Sai class GT: 4 ô tô con/taxi rõ ràng giữa đường bị GT gán sai class (hộp cam fp_cls car trên chính ô tô con)
+7,3ef7bb72-f5d465ea.jpg,4.862679102559392,dawn/dusk,clear,10,6,3,4,y,Sai class GT: ngược sáng mạnh nhưng GT gán lẫn bus/truck cho xe van thương mại sát camera và thiếu 1 xe con bên trái
+8,76789cf3-03f67495.jpg,4.819856818751737,night,clear,22,11,4,0,y,Thiếu nhãn GT: nhiều người đi bộ thật trên vỉa hè ban đêm bị bỏ sót nhãn GT (model báo đúng nhưng tính FP đỏ)
+9,351e2c4f-fbe8d451.jpg,4.726132438080606,night,clear,22,7,6,3,n,"Lỗi model: ngã tư ban đêm mờ chuyển động và chói đèn, bỏ sót/nhầm class xe tải và người đi bộ vỉa hè"
+10,07ff4e00-cf1132c1.jpg,4.723036081833703,daytime,overcast,19,10,1,3,n,Lỗi model: bỏ sót người đi bộ nhỏ ở xa trên vỉa hè và nhầm class giữa xe tải thùng và xe buýt góc phải
+11,5581cf63-e5b367c9.jpg,4.665391477296378,daytime,undefined,33,17,7,1,y,"Thiếu nhãn GT: ngã tư đông người, nhiều người đi bộ thật trên vỉa hè không được gán nhãn GT"
+12,b0fa33cf-8d19d416.jpg,4.664880973557988,daytime,undefined,36,17,4,0,n,Lỗi model: đám đông người đi bộ bị che khuất chồng chéo trong bóng râm vỉa hè trái và phía xa
+13,a1babb9f-5baef01e.jpg,4.614748497584737,daytime,rainy,22,8,3,1,y,Sai class GT: ki-ốt/quầy bên đường giữa ảnh bị GT gán nhầm thành bus/truck gây lỗi phân loại trời mưa
+14,83544d3d-d0bb95fa.jpg,4.569311064624889,daytime,undefined,6,5,0,2,n,Lỗi model: phản chiếu kính lái rất nặng (logo in ngược) kèm mờ chuyển động mạnh làm bỏ sót xe tải và xe buýt
+15,11577eed-53fb5e4d.jpg,4.567311523871451,daytime,undefined,25,12,6,0,y,Thiếu nhãn GT: bỏ sót nhãn cho ô tô con rìa trái và một số người đi bộ/biển báo thật trên phố
+16,2ca868dc-6887f5d1.jpg,4.467018217179248,daytime,clear,6,6,2,0,n,Lỗi model: 6 xe tải thùng đỗ sau hàng rào lưới mắt cáo che chắn toàn bộ khung hình
+17,56d9d586-af9e8197.jpg,4.422284408901991,daytime,clear,34,17,2,1,y,Thiếu nhãn GT: thiếu nhãn GT cho biển báo giao thông rõ ràng (conf>=0.6) kèm nhiều người đi bộ nhỏ trong bóng râm
+18,a5b7adfe-e74cba0a.jpg,4.373115420882916,daytime,partly cloudy,19,11,4,2,y,Sai class GT: xe tải thùng trắng bên phải bị GT gán nhầm thành bus và thiếu nhãn cho 1 người đi bộ + 1 xe tải
+19,ad519a6f-0c3c6c2b.jpg,4.363251041664326,night,clear,22,11,4,4,n,"Lỗi model: ban đêm đèn pha chói lóa, nhầm class giữa bus/truck ở xa và bỏ sót người đi bộ tối màu"
+20,a216d865-7a35b75d.jpg,4.351154167762598,daytime,clear,9,6,5,0,y,Lỗi box GT: hộp GT bus vẽ lệch/trùm lên người đi xe máy và khu vực bảng hiệu rìa phải
+21,430c4b0f-0c4a91a5.jpg,4.305246212854248,daytime,clear,19,10,4,1,n,"Lỗi model: nắng gắt bóng đổ phức tạp, bỏ sót cụm người đi bộ trên vỉa hè phải và xe buýt nhỏ ở xa"
+22,1a63c3c1-d2545a08.jpg,4.298819958879475,daytime,clear,16,11,3,0,n,Lỗi model: bóng râm tối hai bên vỉa hè phố hẹp làm bỏ sót 11 người đi bộ nhỏ và bị che khuất
+23,1ec47c1b-d6fac60e.jpg,4.281899475886102,daytime,clear,14,5,0,0,n,Lỗi model: 5 xe buýt trường học xếp lớp dài bị che khuất nặng bởi các xe con đỗ phía trước
+24,6b7feb1a-baf7d8be.jpg,4.269810308382705,daytime,snowy,47,18,3,0,n,Lỗi model: thời tiết tuyết với đám đông người đi bộ áo tối màu chồng lớp dày đặc qua ngã tư
+25,9dae198b-c27b52fd.jpg,4.180492305052134,night,clear,5,5,1,1,n,"Lỗi model: ban đêm rất thiếu sáng, bỏ sót 4 xe tải tối màu và xe tải bị cắt khung rìa phải"
+26,38856657-00f8d4e3.jpg,4.1466623603555135,daytime,partly cloudy,34,16,5,1,n,Lỗi model: cảnh phố đông nhiều người đi bộ và xe kích thước nhỏ ở khoảng cách xa bị che khuất
+27,80b3fc35-c3496b02.jpg,4.140425724353155,daytime,overcast,36,15,4,3,y,Sai class GT: đầu xe tải lớn sát rìa trái bị GT gán sai class (model đoán đúng truck) và thiếu 1 nhãn ô tô
+28,2ca868dc-23ece425.jpg,4.108982355737159,daytime,clear,6,6,0,0,n,Lỗi model: 6 thùng xe tải bị che phủ hoàn toàn sau hàng rào lưới B40 dày đặc
+29,5c578a8e-42e4c06e.jpg,4.106562683801551,daytime,overcast,33,15,0,0,n,"Lỗi model: ngã tư đông đúc, bỏ sót 12 người đi bộ nhỏ và bị che khuất ở tầm xa"
+30,88d7aa59-0c259c1d.jpg,4.09767183965176,dawn/dusk,overcast,20,10,2,0,n,"Lỗi model: hoàng hôn, bỏ sót hàng xe buýt đỗ chồng lớp ở xa bên phải và cụm biển báo rìa trái"
+31,7ee9cedb-2a1f1c77.jpg,4.095105020611933,daytime,partly cloudy,13,7,0,3,y,Sai class GT: ranh giới mờ giữa van/truck/bus khiến xe van chở hàng trắng phía trước bị GT gán khác class model
+32,54e31991-4ade615e.jpg,4.094453873374763,night,clear,8,5,3,0,n,"Lỗi model: ban đêm thiếu sáng, bỏ sót 5 xe tải tối màu bên trái và nhận nhầm rào chắn thi công thành xe"
+33,9003a51f-f4690f73.jpg,4.080565752010524,daytime,clear,10,3,6,2,y,Thiếu nhãn GT: bỏ sót nhãn GT cho biển báo giao thông rõ nét bên phải và mơ hồ nhãn xe bán tải phía trước
+34,224cedaf-adcd9614.jpg,4.079304600016283,dawn/dusk,undefined,25,15,3,2,y,Thiếu nhãn GT: thiếu nhãn người đi bộ thật trên vỉa hè trái kèm nhầm class xe buýt bị cắt khung rìa phải
+35,6de41b44-c793e975.jpg,4.071789264661237,daytime,partly cloudy,25,14,0,1,n,Lỗi model: bỏ sót 9 người đi bộ và 4 biển báo kích thước nhỏ bị che khuất bên vỉa hè phải
+36,228330f4-1199dc8d.jpg,4.067367891294661,daytime,partly cloudy,27,14,0,1,n,Lỗi model: bỏ sót 12 người đi bộ kích thước rất nhỏ đứng xa trên vỉa hè đối diện
+37,9a89fb55-e4060e1d.jpg,4.06727336992956,daytime,partly cloudy,12,6,3,2,y,Thiếu nhãn GT: thiếu nhãn biển báo giao thông rõ ràng phía trên giao lộ kèm nhầm bus/truck sát rìa trái
+38,7cdbd0bf-b192b641.jpg,4.067023715948813,daytime,undefined,10,6,0,3,y,Sai class GT: hai xe cứu thương FDNY giống hệt nhau bị GT gán class không nhất quán (bus/car) gây nhầm với truck
+39,aff5ee2d-8a039c82.jpg,4.057701754346812,daytime,undefined,20,8,8,0,y,Thiếu nhãn GT: hàng loạt người đi bộ rõ ràng dọc vỉa hè bên phải bị bỏ sót hoàn toàn nhãn GT (8 FP đỏ)
+40,315a80c6-810a46dd.jpg,4.033691722142471,daytime,clear,29,15,4,1,y,Thiếu nhãn GT: thiếu nhãn GT cho người đi bộ trên vỉa hè phải và ô tô con phía xa (model dự đoán đúng)
+41,65b76048-04d06183.jpg,4.014713409248223,daytime,undefined,24,14,3,3,y,Sai class GT: xe tải/xe chở khách trắng sát trái và sau xe đen bị GT gán chồng chéo giữa truck và bus
+42,428f2b79-f2209431.jpg,3.929610400372748,night,clear,10,6,1,3,y,Sai class GT: xe shuttle bus trắng rõ ràng ngay phía trước phải bị GT gán nhầm thành truck (model nhận đúng bus conf=0.92)
+43,55616678-4e4775ca.jpg,3.917696299999279,daytime,partly cloudy,10,7,6,2,y,Thiếu nhãn GT: thiếu nhãn cho 2 bảng chỉ dẫn xanh lớn rõ nét góc trái và mơ hồ car/truck ở hàng xe bãi đỗ
+44,5325fe9a-33dcab7d.jpg,3.9108404087064015,daytime,clear,46,20,3,0,y,"Thiếu nhãn GT: ngã tư đông người đi bộ, nhiều người thật đứng trên vạch sang đường bị thiếu nhãn GT"
+45,18285276-becaf072.jpg,3.889421567979004,night,snowy,14,7,1,2,n,"Lỗi model: ban đêm tuyết rơi, nhầm xe buýt lớn bên trái thành truck và bỏ sót xe/người trong tối"
+46,3cb08f5b-bef1e740.jpg,3.8787914094223335,daytime,overcast,32,12,3,1,n,Lỗi model: bỏ sót 8 người đi bộ nhỏ dưới tán cây vỉa hè phải và nhầm xe tải nhỏ/bus ở xa
+47,8a562a98-d2867d94.jpg,3.872380764196732,dawn/dusk,snowy,6,4,3,1,n,"Lỗi model: ánh sáng gầm cầu tối tương phản cao khi trời tuyết, bỏ sót 3 xe tải xa và báo nhầm bảng trên trần"
+48,21f2ef7f-941510cb.jpg,3.867837494418211,daytime,undefined,28,15,5,2,n,Lỗi model: bỏ sót người đi bộ nhỏ trên vỉa hè hai bên và nhầm class giữa xe bán tải (pickup) và ô tô con
+49,21ef1092-547a6c60.jpg,3.8665062195367534,daytime,overcast,26,15,1,0,n,Lỗi model: bỏ sót 13 người đi bộ kích thước nhỏ xếp lớp trên vỉa hè phải và phía xa
+50,573d57ae-83d418aa.jpg,3.84869795011629,dawn/dusk,overcast,6,5,0,4,n,"Lỗi model: ngược sáng hoàng hôn, các xe kích thước rất nhỏ ở xa trên cao tốc bị bỏ sót và nhầm class"
+51,46ff330c-79989d09.jpg,3.832674320636759,daytime,undefined,30,10,6,0,y,Thiếu nhãn GT: nhiều người đi bộ thật tại khu đón khách sân bay bên phải không được gán nhãn GT
+52,605381b5-9b9fd726.jpg,3.8229658358038057,undefined,rainy,7,7,0,1,n,Lỗi model: nước mưa dày đặc trên kính chắn gió làm nhòe toàn bộ khung hình và bỏ sót xe phía trước
+53,63e2e460-56d94468.jpg,3.820397847225374,daytime,undefined,33,14,3,1,y,Thiếu nhãn GT: thiếu nhãn cho người đi bộ vỉa hè và lỗi bối cảnh đặc thù xe đẩy hàng/xe cẩu công trình
+54,58863605-132f233f.jpg,3.82009090400208,dawn/dusk,undefined,19,12,2,0,n,"Lỗi model: ánh sáng chạng vạng, bỏ sót 12 người đi bộ nhỏ phía xa và bị che bởi nhà chờ xe buýt góc phải"
+55,2f78a740-ac9fd485.jpg,3.804172481430768,daytime,undefined,13,8,3,3,n,Lỗi model: phản chiếu kính lái mạnh và các xe tải/bán tải rất nhỏ ở làn cao tốc xa bị bỏ sót/nhầm sang car
+56,a3a0f34f-45006c12.jpg,3.8038793609429287,daytime,overcast,11,5,3,1,n,Lỗi model: nhầm xe tải bưu điện USPS cỡ lớn cắt khung rìa phải thành xe buýt và sót người đi bộ nhỏ
+57,8f31ad3a-928becae.jpg,3.8015950011985553,night,clear,23,13,2,1,n,"Lỗi model: ban đêm đèn pha lóa, bỏ sót dãy xe con, xe buýt và biển báo kích thước nhỏ ở tầm xa"
+58,1a07eecb-6de57c5c.jpg,3.794229842363797,daytime,rainy,37,13,5,1,n,"Lỗi model: trời mưa đường ướt, bỏ sót 9 người đi bộ nhỏ dọc vỉa hè trái/phải và phía sau taxi"
+59,543cffd7-f5ef9d2c.jpg,3.7699740812657017,dawn/dusk,overcast,14,7,2,2,y,Thiếu nhãn GT: bỏ sót nhãn cho người đi bộ dọc công trường bên phải và nhầm ranh giới truck/bus xe thùng phía trước
+60,4781d4e3-f40f9e8b.jpg,3.766076080868892,dawn/dusk,undefined,22,10,2,0,y,Lỗi box GT: vẽ trùng/lệch hộp GT (gán thêm bus đè lên chính xe van trắng đã có hộp GT car phía trước)
+61,7609cb88-3349196f.jpg,3.764175317538221,night,clear,20,11,5,0,n,"Lỗi model: ngã tư ban đêm rất thiếu sáng, bỏ sót 7 người đi bộ áo tối màu và 3 ô tô trong vùng tối"
+62,3dfe97a6-5c1edf99.jpg,3.732953286204818,daytime,clear,12,7,4,2,n,"Lỗi model: ngược nắng mặt trời chiếu thẳng ống kính gây lóa nặng, bỏ sót xe tải và người đi bộ ngược sáng"
+63,ac7b2845-fd514af7.jpg,3.72240485378358,daytime,overcast,28,8,6,4,y,Lỗi box GT: vẽ chồng/lệch nhiều hộp GT lên đầu xe buýt sát rìa phải và thiếu nhãn biển báo trên cầu vượt
+64,60a578a9-2721826d.jpg,3.721953229260713,daytime,undefined,21,9,1,3,y,Sai class GT: hai xe van giao hàng cỡ trung rõ ràng hai bên đường bị GT gán truck trong khi model phân loại car
+65,3e901784-8e726f46.jpg,3.72101987419121,daytime,undefined,18,9,1,0,n,Lỗi model: kính chắn gió bị mờ nước/bụi bên phải và bỏ sót 6 người đi bộ cùng xe buýt nhỏ bên trái
+66,00c29c52-f9524f1e.jpg,3.715116263499869,daytime,overcast,19,7,3,1,n,Lỗi model: bỏ sót xe tải và xe buýt chạy trên cầu vượt phía trên do bị thành cầu che gần hết thân xe
+67,42d2dbbd-cae51954.jpg,3.708653179088296,daytime,overcast,9,4,1,1,n,Lỗi model: xe buýt 2 tầng màu đỏ cắt khung sát camera bị model nhận nhầm thành xe tải và bỏ sót phần thân
+68,b1aa1671-0c1a43bd.jpg,3.692110693926879,daytime,overcast,33,11,1,0,n,Lỗi model: bỏ sót 10 người đi bộ đứng xếp lớp sau hàng xe ô tô tại vỉa hè bên phải
+69,588c2e0c-33e7c0d0.jpg,3.675677501759811,daytime,clear,26,13,1,0,n,Lỗi model: bỏ sót 10 người đi bộ và 3 biển báo kích thước nhỏ phía xa sau xe cảnh sát và taxi
+70,15b611fa-a78daa23.jpg,3.661997045532797,dawn/dusk,partly cloudy,8,2,1,2,n,"Lỗi model: ánh sáng hoàng hôn trên cao tốc, 2 xe buýt rất nhỏ ở làn ngược chiều bị nhầm sang truck"
+71,7cc75f1e-5329ed94.jpg,3.6578600783332815,daytime,overcast,37,10,9,0,y,Thiếu nhãn GT: nhiều người đi bộ rõ ràng đứng hai bên ngã tư không được gán nhãn GT (9 FP đỏ)
+72,8a6171db-70ef5190.jpg,3.652716053431924,daytime,undefined,25,8,4,1,y,Thiếu nhãn GT: thiếu nhãn GT cho một số người đi bộ thật đứng dọc vỉa hè bên phải
+73,87b5bbd7-cf0ddfd9.jpg,3.6353411617121214,daytime,clear,4,2,2,2,n,Lỗi model: vật thể kích thước rất nhỏ ở xa trên phố dốc bị nhầm class giữa bus và truck
+74,0cef5379-488f05b6.jpg,3.621573768837512,dawn/dusk,undefined,32,15,1,0,n,Lỗi model: kính lái phản chiếu ánh sáng mờ nhòe khi trời chạng vạng làm bỏ sót 9 người đi bộ và 3 ô tô xa
+75,2074b19a-58e05d02.jpg,3.619301759469821,daytime,clear,26,10,2,1,n,Lỗi model: kính lái bị phản chiếu nặng và bỏ sót 4 biển báo cùng 3 xe buýt kích thước nhỏ ở xa
+76,a2c906ad-0c7de904.jpg,3.618252205330147,daytime,overcast,19,8,3,1,n,Lỗi model: bỏ sót 5 người đi bộ kích thước nhỏ dọc vỉa hè bên phải và xe nhỏ ở làn xa
+77,1154eff3-8d3d8564.jpg,3.5976935654500344,night,clear,22,7,5,0,y,Thiếu nhãn GT: nhiều người đi bộ thật trên vỉa hè ban đêm bên phải bị bỏ sót nhãn GT (5 FP đỏ)
+78,98ae55ec-9b97762e.jpg,3.588389688105131,night,rainy,17,7,10,0,y,Lỗi box GT: hộp GT vẽ quá rộng gộp cả cụm người đi bộ ban đêm thành một box khiến model tách từng người bị phạt FP
+79,15569b20-48e496f5.jpg,3.586361573824868,daytime,undefined,39,13,5,0,y,Thiếu nhãn GT: đám đông qua đường dày đặc che khuất xe buýt lớn và thiếu nhãn GT cho người đi bộ thật (conf>=0.6)
+80,2ca868dc-9215ca32.jpg,3.571726953300889,dawn/dusk,clear,24,9,3,2,n,"Lỗi model: ánh sáng hoàng hôn ngược sáng gần nhà ga, bỏ sót xe con, xe buýt và biển báo nhỏ ở xa"
+81,8612ad4f-6fe97e60.jpg,3.569478289569748,undefined,undefined,4,2,0,2,n,Lỗi model: ảnh chụp trong đường hầm tối kèm mờ chuyển động mạnh làm nhầm class 2 xe ở phía xa
+82,31f03d27-ca186114.jpg,3.5689743812439803,daytime,rainy,15,5,1,3,y,Sai class GT: xe tải giao hàng TOM CAT BAKERY rất rõ bên trái bị GT gán nhầm thành bus (model nhận đúng truck)
+83,5f9f83e0-ad13c808.jpg,3.565396520696618,dawn/dusk,clear,1,1,0,2,y,Sai class GT: xe buýt du lịch lớn góc trái bị GT gán nhầm thành truck trong khi model nhận đúng bus
+84,87ca2979-da874eeb.jpg,3.5584564549593134,daytime,overcast,29,13,3,0,n,Lỗi model: bỏ sót cụm 8 biển báo giao thông nhỏ bị tán cây che khuất bên lề trái
+85,95ebd7d6-4a6119be.jpg,3.5546492902526032,daytime,undefined,22,11,2,0,n,Lỗi model: bỏ sót 9 người đi bộ đứng sau hàng rào chắn và bị che khuất bên vỉa hè phải
+86,9d121b3d-083909b3.jpg,3.554354160382058,daytime,overcast,11,4,1,1,n,Lỗi model: bỏ sót 4 xe buýt đỗ phía sau hàng rào tôn bên phải do bị che khuất phần lớn thân xe
+87,6a36991f-5f380c0d.jpg,3.5472764781239885,night,clear,41,15,5,0,y,"Thiếu nhãn GT: phố đêm đông người, thiếu nhãn GT cho người đi bộ trên vạch sang đường và biển báo rõ nét"
+88,4ce27116-2695d66c.jpg,3.531822373328851,night,clear,17,7,7,0,n,"Lỗi model: ngã tư ban đêm rất thiếu sáng, bỏ sót 6 người đi bộ trong bóng tối và báo nhầm đèn đường"
+89,88ac8b68-901556a7.jpg,3.530697933945849,dawn/dusk,overcast,7,2,2,2,n,Lỗi model: nhận nhầm ảnh chân dung trên bảng quảng cáo thành người đi bộ và nhầm 2 xe buýt nhỏ ở xa
+90,395b6a26-159cb4bb.jpg,3.5204149079779503,daytime,undefined,11,7,2,4,y,Sai class GT: loạt 4 xe bán tải/dịch vụ màu trắng dọc đường bị GT gán truck gây mâu thuẫn với lớp car của model
+91,51574942-81da1ac9.jpg,3.515804018951159,daytime,undefined,33,12,4,1,y,Thiếu nhãn GT: thiếu nhãn GT cho ô tô đỗ bên đường và bỏ sót người đi bộ nhỏ trên vỉa hè
+92,42f355a7-44f9a0ff.jpg,3.5154439464056177,daytime,overcast,8,4,1,2,n,Lỗi model: bỏ sót thùng xe tải phía sau hàng rào công trường bên phải và nhầm class xe nhỏ ở xa
+93,717ede6a-17ab6829.jpg,3.507077439221316,dawn/dusk,clear,16,7,2,2,y,Sai class GT: xe bán tải đen cỡ trung ngay sát bên phải bị GT gán truck trong khi guideline mơ hồ với car
+94,2cb60d11-f6e01d18.jpg,3.496439009627595,daytime,clear,18,7,2,2,y,Thiếu nhãn GT: thiếu nhãn GT cho biển báo lối vào hầm Lincoln và bỏ sót xe buýt bị khuất sau ô tô trái
+95,4d97e3fb-4131de11.jpg,3.493359732449411,daytime,undefined,18,8,3,0,n,Lỗi model: ngã tư đông phương tiện lớn che khuất tầm nhìn làm bỏ sót 7 người đi bộ đứng kẹt giữa các xe
+96,2a930317-df39a668.jpg,3.490826123433864,daytime,undefined,18,5,5,1,n,Lỗi model: nhận nhầm nhà chờ/bảng quảng cáo lớn rìa phải thành xe tải (FP conf>=0.6) và sót xe phía xa
+97,55125a9b-72aeff46.jpg,3.488193745077286,daytime,undefined,16,7,5,1,y,Thiếu nhãn GT: thiếu nhãn GT cho biển báo giao thông phía trên ngã tư và xe buýt bị khuất sau hàng ô tô
+98,705c6dce-2f73d5f8.jpg,3.483240481867081,daytime,snowy,4,2,0,2,n,Lỗi model: hai xe kích thước rất nhỏ ở rìa trái làn ngược chiều bị nhầm từ truck/bus sang car
+99,4460b3df-2ec59647.jpg,3.467621074649006,dawn/dusk,clear,23,15,0,1,n,"Lỗi model: hoàng hôn thiếu sáng, bỏ sót 8 ô tô con và 5 người đi bộ kích thước nhỏ ở tầm xa"
+100,6ad71608-e30f2804.jpg,3.462182988126328,dawn/dusk,undefined,23,8,9,1,y,Thiếu nhãn GT: nhiều biển báo giao thông và người đi bộ thật trên phố chạng vạng không được gán nhãn GT (9 FP đỏ)

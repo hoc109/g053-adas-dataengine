@@ -1,9 +1,50 @@
 {
-  "total_reviewed": 0,
-  "label_issue_count": 0,
-  "label_issue_pct": 0.0,
-  "genuine_model_error_count": 0,
-  "genuine_model_error_pct": 0.0,
-  "buckets": [],
-  "by_rank": {}
+  "total_reviewed": 100,
+  "label_issue_count": 43,
+  "label_issue_pct": 43.0,
+  "genuine_model_error_count": 57,
+  "genuine_model_error_pct": 57.0,
+  "buckets": [
+    {
+      "label": "Thiếu nhãn GT (model đúng)",
+      "group": "Vấn đề ở dữ liệu",
+      "count": 23,
+      "pct": 23.0
+    },
+    {
+      "label": "Box GT bị lệch / gộp / trùng",
+      "group": "Vấn đề ở dữ liệu",
+      "count": 4,
+      "pct": 4.0
+    },
+    {
+      "label": "Sai class / mơ hồ guideline",
+      "group": "Vấn đề ở dữ liệu",
+      "count": 16,
+      "pct": 16.0
+    },
+    {
+      "label": "Lỗi thật của model",
+      "group": "Lỗi model",
+      "count": 57,
+      "pct": 57.0
+    }
+  ],
+  "by_rank": {
+    "top_25": {
+      "count": 11,
+      "n": 25,
+      "pct": 44.0
+    },
+    "top_50": {
+      "count": 23,
+      "n": 50,
+      "pct": 46.0
+    },
+    "top_100": {
+      "count": 43,
+      "n": 100,
+      "pct": 43.0
+    }
+  }
 }

@@ -489,7 +489,7 @@ def audit():
             a3.metric(f"Nhiễu nhãn Top-{_rev_disp}", f"{audit_meta.get('label_issue_pct', 0)}%", f"{audit_meta.get('label_issue_count', 0)}/{_rev_disp} ảnh")
         a4.metric("Ca khó thật do Model", f"{audit_meta.get('genuine_model_error_pct', 0)}%", f"{audit_meta.get('genuine_model_error_count', 0)}/{_rev_disp} ảnh")
     else:
-        st.info("200 ảnh được xếp hạng theo độ khó. Nhóm chưa chấm nhãn thủ công nên chưa có tỉ lệ nhiễu nhãn.")
+        st.info("Chưa có kết quả tổng hợp từ bảng chấm nhãn thủ công.")
 
     col_cm, col_tide = st.columns([1.25, 0.95])
     with col_cm:
@@ -528,7 +528,7 @@ def audit():
             st.plotly_chart(fig_tide, width="stretch")
 
     st.divider()
-    st.subheader("Trình duyệt tương tác ảnh cần rà soát (`review_sheet.csv`)")
+    st.subheader("Trình duyệt tương tác ảnh đã chấm mắt (`review_sheet.csv`)")
     rev_csv = DATA / "review.csv"
     if rev_csv.exists():
         rev = pd.read_csv(rev_csv, keep_default_na=False)
